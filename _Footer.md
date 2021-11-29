@@ -1,3 +1,0 @@
-```matlab
-hello world
-```
