@@ -1,3 +1,3 @@
-```js
+```matlab
 hello world
 ```
